@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@breezystack/lamejs": "1.2.7",
-    "fflate": "0.8.3",
+    "fflate": "0.8.4",
     "marked": "18.2.1",
     "playwright": "1.65.1"
   }
